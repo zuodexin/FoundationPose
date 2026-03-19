@@ -1,0 +1,1 @@
+python run_linemod.py --linemod_dir /mnt/data2/dexin/BOP_full/lm  --use_reconstructed_mesh 0
